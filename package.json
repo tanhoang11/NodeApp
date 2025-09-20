@@ -1,0 +1,12 @@
+{
+  "name": "buoi2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "Phạm Tấn Hoàng",
+  "license": "ISC"
+}
